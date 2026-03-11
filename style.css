@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700;900&display=swap');
+
+:root {
+  --primary: #ff0000;
+  --bauhaus-blue: #0055ff;
+  --bauhaus-yellow: #ffcc00;
+  --background-light: #f8f5f5;
+}
+
+body {
+  font-family: 'Work Sans', sans-serif;
+  background-color: var(--background-light);
+  color: #0f172a;
+  overflow-x: hidden;
+  margin: 0;
+}
+
+.bauhaus-grid {
+  background-size: 40px 40px;
+  background-image: radial-gradient(circle, #e5e7eb 1px, transparent 1px);
+}
+
+.bauhaus-input {
+  background-color: white;
+  border: 4px solid black;
+  padding: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  width: 100%;
+  transition: all 0.2s ease;
+}
+
+.bauhaus-input:focus {
+  outline: none;
+  border-color: var(--primary);
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0px 0px black;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+}
+
+/* Entry Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.5s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.3s ease-out forwards;
+}
+
+/* Custom Bauhaus Shadows */
+.bauhaus-shadow {
+  box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+}
+
+.bauhaus-shadow-sm {
+  box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+}
+
+/* Button Hover Effects */
+.bauhaus-btn-hover:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px black;
+}
+
+.bauhaus-btn-hover:active {
+  transform: translate(0px, 0px);
+  box-shadow: 2px 2px 0px 0px black;
+}
+
+/* Sorting Bar Transitions */
+.sort-bar {
+  transition: height 0.2s ease, background-color 0.2s ease;
+}
+
+.queue-node {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.list-node {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.list-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  color: black;
+}
+
+.stack-node {
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Tailwind 4 custom colors mapping for the browser script */
+@theme {
+  --color-primary: #ff0000;
+  --color-bauhaus-blue: #0055ff;
+  --color-bauhaus-yellow: #ffcc00;
+  --color-background-light: #f8f5f5;
+}

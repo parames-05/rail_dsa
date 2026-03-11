@@ -1,0 +1,44 @@
+# -----------------------------
+# OS Generated Files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
+
+# -----------------------------
+# Node / Package Managers
+# (only if you later add build tools)
+# -----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# -----------------------------
+# Environment variables
+# -----------------------------
+.env
+.env.local
+
+# -----------------------------
+# IDE / Editor folders
+# -----------------------------
+.vscode/
+.idea/
+
+# -----------------------------
+# Temporary files
+# -----------------------------
+*.tmp
+*.temp
+*.cache
+
+# -----------------------------
+# Build folders (future proof)
+# -----------------------------
+dist/
+build/ 
